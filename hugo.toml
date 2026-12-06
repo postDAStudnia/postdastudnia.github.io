@@ -1,89 +1,46 @@
-baseURL = 'https://rafal-a-bogaczewicz.github.io'
+baseURL = 'https://postdastudnia.jezuici.pl'
+languageCode = 'pl'
 defaultContentLanguage = 'pl'
-title = 'Rafał A. Bogaczewicz'
+title = 'Studnia | Duszpasterstwo Postakademickie'
 
 # Budujemy ab initio - brak zewnętrznego motywu
 theme = []
 
 [params]
-  gorska_zielen = "#4a674f"
-  bio_pl = "Pasjonat odkrywania świata\u00A0— zarówno naukowo, jak i\u00A0podczas wypraw."
-  bio_en = "Passionate about discovery\u00A0— both in\u00A0research and during exploration."
+  niebieski = "#1D92E0"
+  bio = "Duszpasterstwo Postakademickie Studnia w Krakowie — przestrzeń dla młodych dorosłych, formacji, wspólnoty i dyskusji."
+  # Tutaj możesz podać ścieżkę do logo/zdjęcia w folderze static/images/
+  logo = "logo_studnia.webp" 
 
-[languages]
-  [languages.pl]
-    languageName = 'PL'
-    contentDir = 'content/pl'
-    weight = 1
-    description = "Rafał A. Bogaczewicz — fizyk teoretyk i pasjonat odkrywania świata. Doktorant w Instytucie Fizyki Teoretycznej PWr, badający optykę kwantową ciała stałego."
-    [languages.pl.menu]
-      [[languages.pl.menu.main]]
-        identifier = "home"
-        name = "Start"
-        url = "/"
-        weight = 1
-      [[languages.pl.menu.main]]
-        identifier = "about"
-        name = "O mnie"
-        url = "about"
-        weight = 2
-      [[languages.pl.menu.main]]
-        identifier = "publications"
-        name = "Publikacje"
-        url = "publications"
-        weight = 3
-      [[languages.pl.menu.main]]
-        identifier = "conferences"
-        name = "Konferencje"
-        url = "conferences"
-        weight = 4
-      [[languages.pl.menu.main]]
-        identifier = "teaching"
-        name = "Dydaktyka"
-        url = "teaching"
-        weight = 5
-      [[languages.pl.menu.main]]
-        identifier = "passions"
-        name = "Pasje"
-        url = "passions"
-        weight = 6
+[[menu.main]]
+  identifier = "home"
+  name = "Start"
+  url = "/"
+  weight = 1
 
-  [languages.en]
-    languageName = 'EN'
-    contentDir = 'content/en'
-    weight = 2
-    description = "Rafał A. Bogaczewicz — theoretical physicist and passionate about discovery. PhD student at the Institute of Theoretical Physics (WUST), researching solid-state quantum optics."
-    [languages.en.menu]
-      [[languages.en.menu.main]]
-        identifier = "home"
-        name = "Home"
-        url = "/"
-        weight = 1
-      [[languages.en.menu.main]]
-        identifier = "about"
-        name = "About Me"
-        url = "about"
-        weight = 2
-      [[languages.en.menu.main]]
-        identifier = "publications"
-        name = "Publications"
-        url = "publications"
-        weight = 3
-      [[languages.en.menu.main]]
-        identifier = "conferences"
-        name = "Conferences"
-        url = "conferences"
-        weight = 4
-      [[languages.en.menu.main]]
-        identifier = "teaching"
-        name = "Teaching"
-        url = "teaching"
-        weight = 5
-      [[languages.en.menu.main]]
-        identifier = "passions"
-        name = "Passions"
-        url = "passions"
-        weight = 6
+[[menu.main]]
+  identifier = "about"
+  name = "O nas"
+  url = "/o-nas/"
+  weight = 2
+
+[[menu.main]]
+  identifier = "spotkania"
+  name = "Spotkania"
+  url = "/spotkania/"
+  weight = 3
+
+[[menu.main]]
+  identifier = "aktualnosci"
+  name = "Aktualności"
+  url = "/aktualnosci/"
+  weight = 4
+
+[[menu.main]]
+  identifier = "kontakt"
+  name = "Kontakt"
+  url = "/kontakt/"
+  weight = 5
 
 [markup]
   [markup.goldmark.renderer]

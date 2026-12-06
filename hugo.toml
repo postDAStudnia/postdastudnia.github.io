@@ -1,4 +1,4 @@
-baseURL = 'postdastudnia.github.io'
+baseURL = 'https://postdastudnia.github.io'
 languageCode = 'pl'
 defaultContentLanguage = 'pl'
 title = 'Studnia | Duszpasterstwo Postakademickie'

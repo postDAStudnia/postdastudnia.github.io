@@ -1,1 +1,28 @@
+{{ partial "header.html" . }}
 
+<main id="dynamic-content">
+    <div class="page-content">
+        <h1>{{ .Title }}</h1>
+
+        {{/* SEKCJA CYTATU (np. Pismo Święte / Patroni) */}}
+        {{ if .Params.quote }}
+        <div class="values-header" style="margin-bottom: 2rem; padding: 1rem 1.5rem; background-color: var(--light-bg); border-left: 4px solid var(--primary-color, #1D92E0); font-style: italic;">
+            <div class="quote-text">
+                "{{ .Params.quote | replaceRE " ([iozwuA-Z]) " " $1&nbsp;" | safeHTML }}"
+            </div>
+            {{ if .Params.quote_ref }}
+            <div class="quote-ref" style="text-align: right; font-weight: bold; margin-top: 0.5rem; font-style: normal;">
+                — {{ .Params.quote_ref }}
+            </div>
+            {{ end }}
+        </div>
+        {{ end }}
+
+        {{/* GŁÓWNA TREŚĆ STRONY (Z LIKWIDACJĄ SIEROTEK) */}}
+        <div class="markdown-body">
+            {{ .Content | replaceRE " ([iozwuA-Z]) " " $1&nbsp;" | safeHTML }}
+        </div>
+    </div>
+</main>
+
+{{ partial "footer.html" . }}

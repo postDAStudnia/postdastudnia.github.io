@@ -14,6 +14,28 @@
     <link rel="canonical" href="{{ .Permalink }}">
 
     <style>
+        .logo-link {
+            display: inline-block;
+            border: 3px solid var(--primary-color);
+            border-radius: 10px;
+            padding: 4px; /* delikatny biały odstęp między ramką a obrazkiem */
+            line-height: 0; /* usuwa zbędny pasek na dole pod obrazkiem */
+            flex-shrink: 0;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .logo-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(29, 146, 224, 0.35);
+        }
+
+        .profile-img { 
+            width: 260px; 
+            height: auto; 
+            border-radius: 6px; 
+            object-fit: cover; 
+            display: block;
+        }
         /* --- ZMIENNE I MOTYWY --- */
         :root { f
             --primary-color: {{ .Site.Params.niebieski | default "#1D92E0" }}; 
@@ -158,11 +180,10 @@
     <header>
         <div class="header-main-box">
             {{ if .Site.Params.logo }}
-            <a href="https://dastudnia.jezuici.pl/" target="_blank" rel="noopener noreferrer" title="Przejdź do strony DA Studnia">
+            <a href="https://twoj-adres-da-studnia.pl" target="_blank" rel="noopener noreferrer" title="Przejdź do strony DA Studnia" class="logo-link">
                 <img src="{{ printf "images/%s" .Site.Params.logo | absURL }}" alt="{{ .Site.Title }}" class="profile-img">
             </a>
-            {{ end }}
-            <div class="name-bio-box">
+            {{ end }}            <div class="name-bio-box">
                 <h1>{{ .Site.Title }}</h1>
                 <div class="bio">
                     {{ .Site.Params.bio }}

@@ -15,7 +15,7 @@
 
     <style>
         /* --- ZMIENNE I MOTYWY --- */
-        :root { 
+        :root { f
             --primary-color: {{ .Site.Params.niebieski | default "#1D92E0" }}; 
             --bg-color: #ffffff;
             --text-color: #000000;
@@ -158,7 +158,9 @@
     <header>
         <div class="header-main-box">
             {{ if .Site.Params.logo }}
-            <img src="{{ printf "images/%s" .Site.Params.logo | absURL }}" alt="{{ .Site.Title }}" class="profile-img">
+            <a href="https://dastudnia.jezuici.pl/" target="_blank" rel="noopener noreferrer" title="Przejdź do strony DA Studnia">
+                <img src="{{ printf "images/%s" .Site.Params.logo | absURL }}" alt="{{ .Site.Title }}" class="profile-img">
+            </a>
             {{ end }}
             <div class="name-bio-box">
                 <h1>{{ .Site.Title }}</h1>

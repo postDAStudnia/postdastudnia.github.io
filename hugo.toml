@@ -1,14 +1,14 @@
 baseURL = 'https://postdastudnia.github.io'
 languageCode = 'pl'
 defaultContentLanguage = 'pl'
-title = 'Studnia | Duszpasterstwo Postakademickie'
+title = 'Grupa Postakademicka'
 
 # Budujemy ab initio - brak zewnętrznego motywu
 theme = []
 
 [params]
   niebieski = "#1D92E0"
-  bio = "Grupa postakademicka DA Studnia, po studiach szukamy głębi."
+  bio = "Po studiach szukamy głębi."
   # Tutaj możesz podać ścieżkę do logo/zdjęcia w folderze static/images/
   logo = "Studnia.png" 
 

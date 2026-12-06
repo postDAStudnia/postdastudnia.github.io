@@ -156,18 +156,6 @@
 </head>
 <body>
     <header>
-        <div class="controls-top">
-            <!-- Przełącznik Motywu Jasny / Ciemny -->
-            <div class="control-group">
-                <span class="icon">☀️</span>
-                <label class="switch">
-                    <input type="checkbox" id="theme-toggle">
-                    <span class="slider"></span>
-                </label>
-                <span class="icon">🌙</span>
-            </div>
-        </div>
-
         <div class="header-main-box">
             {{ if .Site.Params.logo }}
             <img src="{{ printf "images/%s" .Site.Params.logo | absURL }}" alt="{{ .Site.Title }}" class="profile-img">

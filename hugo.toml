@@ -32,7 +32,7 @@ theme = []
 
 [[menu.main]]
   identifier = "odpowiedzialni"
-  name = "Leaders"
+  name = "Odpowiedzialni"
   url = "/odpowiedzialni/"
   weight = 4
   

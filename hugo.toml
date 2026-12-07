@@ -13,15 +13,15 @@ theme = []
   logo = "Studnia.png" 
 
 [[menu.main]]
-  identifier = "home"
-  name = "Start"
+  identifier = "about"
+  name = "O nas"
   url = "/"
   weight = 1
 
 [[menu.main]]
-  identifier = "about"
-  name = "O nas"
-  url = "/o-nas/"
+  identifier = "aktualnosci"
+  name = "Aktualności"
+  url = "/aktualnosci/"
   weight = 2
 
 [[menu.main]]
@@ -31,17 +31,11 @@ theme = []
   weight = 3
 
 [[menu.main]]
-  identifier = "aktualnosci"
-  name = "Aktualności"
-  url = "/aktualnosci/"
+  identifier = "odpowiedzialni"
+  name = "Leaders"
+  url = "/odpowiedzialni/"
   weight = 4
-
-[[menu.main]]
-  identifier = "kontakt"
-  name = "Kontakt"
-  url = "/kontakt/"
-  weight = 5
-
+  
 [markup]
   [markup.goldmark.renderer]
     unsafe = true

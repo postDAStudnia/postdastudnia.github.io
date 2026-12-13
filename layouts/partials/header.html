@@ -122,6 +122,11 @@
             -webkit-tap-highlight-color: transparent;
         }
 
+        /* Zakładka "O nas" zawsze w pełni wyrazista (ciemnoniebieska), bez stałego podkreślenia */
+        nav a.home-button {
+            opacity: 1 !important;
+        }
+
         /* Otwarta zakładka: pełna widoczność, pogrubienie i podkreślenie */
         nav a.active-link {
             opacity: 1 !important;
@@ -193,7 +198,7 @@
                     {{ end }}
 
                     <li>
-                        <a href="{{ .URL }}" class="{{ if $isActive }}active-link{{ end }}">
+                        <a href="{{ .URL }}" class="{{ if $isActive }}active-link{{ end }} {{ if $isHomeURL }}home-button{{ end }}">
                             {{ .Name }}
                         </a>
                     </li>

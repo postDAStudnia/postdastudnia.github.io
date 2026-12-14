@@ -4,4 +4,9 @@ quote: "Gdzie są dwaj albo trzej zebrani w&nbsp;imię moje, tam jestem pośród
 quote_ref: "Mt 18, 20"
 ---
 
-Strona w budowie.
+Spotykamy się w&nbsp;domku duszpasterstwa przy ul.&nbsp;Piekary 24 w&nbsp;Toruniu.
+
+### Najbliższe terminy
+
+{{< harmonogram >}}
+

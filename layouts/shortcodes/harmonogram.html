@@ -1,0 +1,13 @@
+<div class="schedule-list">
+    {{ range .Site.Data.harmonogram }}
+    <div class="schedule-item">
+        <div class="schedule-date">
+            {{ .data }} {{ with .godzina }}• godz. {{ . }}{{ end }}
+        </div>
+        <div class="schedule-title">{{ .temat }}</div>
+        {{ with .opis }}
+        <div class="schedule-desc">{{ . }}</div>
+        {{ end }}
+    </div>
+    {{ end }}
+</div>

@@ -1,1 +1,17 @@
+- date: "2026-12-19"
+  display_date: "19 grudnia 2026"
+  time: "19:00"
+  title: "Spotkanie biblijne"
+  description: "Wspólne czytanie i rozważanie Słowa Bożego."
 
+- date: "2027-01-09"
+  display_date: "9 stycznia 2027"
+  time: "19:00"
+  title: "Spotkanie medytacyjne"
+  description: "Wprowadzenie do modlitwy w ciszy w duchu ignacjańskim."
+
+- date: "2027-01-23"
+  display_date: "23 stycznia 2027"
+  time: "19:00"
+  title: "Konferencja"
+  description: "Rozmowa na interesujące nas tematy."

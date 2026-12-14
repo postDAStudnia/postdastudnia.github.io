@@ -1,6 +1,6 @@
 ---
 title: "Odpowiedzialni"
-quote: "Nie przyszliśmy na świat, aby szukać wygody, ale aby służyć i rozdawać siebie innym."
+quote: "Nie przyszliśmy na świat, aby szukać wygody, ale aby służyć i&nbsp;rozdawać siebie innym."
 quote_ref: "Św. Alberto Hurtado SJ"
 ---
 

@@ -1,17 +1,26 @@
 {{ partial "header.html" . }}
-<main id="dynamic-content">
-    {{ if .Params.quote }}
-    <div class="values-header">
-        <div class="quote-text">{{ .Params.quote | replaceRE " ([iozwuA-Z]) " " $1&nbsp;" | safeHTML }}</div>
-        {{ with .Params.quote_ref }}
-        <div class="quote-ref">{{ . }}</div>
-        {{ end }}
-    </div>
-    {{ end }}
 
-    <div class="markdown-body">
-        {{/* Globalny filtr typograficzny dla treści strony głównej */}}
-        {{ .Content | replaceRE " ([iozwuA-Z]) " " $1&nbsp;" | safeHTML }}
+<main id="dynamic-content">
+    <div class="page-content">
+        {{ if .Title }}
+        <h1>{{ .Title }}</h1>
+        {{ end }}
+
+        {{ if .Params.quote }}
+        <div class="values-header">
+            <div class="quote-text">{{ .Params.quote | replaceRE " ([iozwuA-Z]) " " $1&nbsp;" | safeHTML }}</div>
+            {{ with .Params.quote_ref }}
+            <div class="quote-ref">{{ . }}</div>
+            {{ end }}
+        </div>
+        {{ end }}
+
+        <div class="markdown-body">
+            {{/* Globalny filtr typograficzny dla treści strony głównej */}}
+            {{ .Content | replaceRE " ([iozwuA-Z]) " " $1&nbsp;" | safeHTML }}
+        </div>
     </div>
 </main>
+
 {{ partial "footer.html" . }}
+

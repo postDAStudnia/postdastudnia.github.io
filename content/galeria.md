@@ -1,6 +1,6 @@
 ---
 title: "Galeria"
-quote: "Ileż piękna kryje się w&nbsp;zwykłych chwilach przeżytych razem! Trzeba&nbsp;umieć&nbsp;je&nbsp;dostrzec i&nbsp;zachować&nbsp;w sercu."
+quote: "Piękno jest rozsiane wszędzie, ale należy tylko do tego, kto potrafi je odkryć."
 quote_ref: "Św. Alberto Hurtado SJ"
 ---
 

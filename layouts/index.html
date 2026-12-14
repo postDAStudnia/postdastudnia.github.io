@@ -2,7 +2,7 @@
 <main id="dynamic-content">
     {{ if .Params.quote }}
     <div class="values-header">
-        <div class="quote-text">„{{ .Params.quote | replaceRE " ([iozwuA-Z]) " " $1&nbsp;" | safeHTML }}”</div>
+        <div class="quote-text">{{ .Params.quote | replaceRE " ([iozwuA-Z]) " " $1&nbsp;" | safeHTML }}</div>
         {{ with .Params.quote_ref }}
         <div class="quote-ref">{{ . }}</div>
         {{ end }}

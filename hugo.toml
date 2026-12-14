@@ -35,6 +35,12 @@ theme = []
   name = "Odpowiedzialni"
   url = "/odpowiedzialni/"
   weight = 4
+
+[[menu.main]]
+  identifier = "galeria"
+  name = "Galeria"
+  url = "/galeria/"
+  weight = 5
   
 [markup]
   [markup.goldmark.renderer]

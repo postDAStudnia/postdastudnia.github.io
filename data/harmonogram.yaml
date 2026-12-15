@@ -1,17 +1,67 @@
 - date: "2026-12-19"
   display_date: "19 grudnia 2026"
-  time: "19:00"
   title: "Spotkanie biblijne"
   description: "Wspólne czytanie i rozważanie Słowa Bożego."
 
 - date: "2027-01-09"
   display_date: "9 stycznia 2027"
-  time: "19:00"
-  title: "Spotkanie medytacyjne"
+  title: "Medytacja"
   description: "Wprowadzenie do modlitwy w ciszy w duchu ignacjańskim."
 
 - date: "2027-01-23"
   display_date: "23 stycznia 2027"
-  time: "19:00"
   title: "Konferencja"
-  description: "Rozmowa na interesujące nas tematy."
+  description: "Tytuł ogłosimy bliżej spotkania."
+
+- date: "2027-02-06"
+  display_date: "6 lutego 2027"
+  title: "Spotkanie tematyczne"
+  description: "Tytuł ogłosimy bliżej spotkania."
+
+- date: "2027-02-20"
+  display_date: "20 lutego 2027"
+  title: "Spotkanie biblijne"
+  description: "Wspólne czytanie i rozważanie Słowa Bożego."
+  
+- date: "2027-03-06"
+  display_date: "6 marca 2027"
+  title: "Medytacja"
+  description: "Wprowadzenie do modlitwy w ciszy w duchu ignacjańskim."
+
+- date: "2027-03-20"
+  display_date: "20 marca 2027"
+  title: "Konferencja"
+  description: "Tytuł ogłosimy bliżej spotkania."
+
+- date: "2027-04-03"
+  display_date: "3 kwietnia 2027"
+  title: "Spotkanie tematyczne"
+  description: "Tytuł ogłosimy bliżej spotkania."
+
+- date: "2027-04-17"
+  display_date: "17 kwietnia 2027"
+  title: "Spotkanie biblijne"
+  description: "Wspólne czytanie i rozważanie Słowa Bożego."
+
+- date: "2027-05-08"
+  display_date: "8 maja 2027"
+  title: "Medytacja"
+  description: "Wprowadzenie do modlitwy w ciszy w duchu ignacjańskim."
+
+- date: "2027-05-22"
+  display_date: "22 maja 2027"
+  title: "Konferencja"
+  description: "Tytuł ogłosimy bliżej spotkania."
+
+- date: "2027-06-05"
+  display_date: "5 czerwca 2027"
+  title: "Spotkanie tematyczne"
+  description: "Tytuł ogłosimy bliżej spotkania."
+
+- date: "2027-06-19"
+  display_date: "19 czerwca 2027"
+  title: "Podsumowanie"
+  description: ""
+
+
+  

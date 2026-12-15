@@ -36,4 +36,20 @@
   @media (max-width: 700px) {
     .onas-container {
       flex-direction: column;
-      gap: 
+      gap: 20px;
+    }
+    .onas-foto-frame, .onas-tekst {
+      width: 100%;
+      flex: none;
+    }
+  }
+</style>
+
+<div class="onas-container">
+  <div class="onas-foto-frame">
+    <img src="{{ "images/zdjecie_ilustracyjne.jpeg" | absURL }}" alt="Wspólnota postakademicka DA Studnia przy stole">
+  </div>
+  <div class="onas-tekst markdown-body">
+    {{ .Inner | markdownify }}
+  </div>
+</div>

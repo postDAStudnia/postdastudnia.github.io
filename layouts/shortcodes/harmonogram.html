@@ -1,5 +1,5 @@
 <div class="schedule-list">
-    {{ range .Site.Data.harmonogram }}
+    {{ range hugo.Data.harmonogram }}
     <div class="schedule-item">
         <div class="schedule-date">
             {{ .data }} {{ with .godzina }}• godz. {{ . }}{{ end }}

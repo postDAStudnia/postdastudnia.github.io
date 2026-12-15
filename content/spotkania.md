@@ -9,6 +9,6 @@ quote_ref: "Mt 18, 20"
 **Godzina:** 17:00
 
 
-<h3 style="color: var(--primary-color); margin-top: 30px;">Najbliższe terminy</h3>
+<h3 style="color: var(--primary-color); margin-top: 30px;">Najbliższe terminy:</h3>
 
 {{< harmonogram >}}

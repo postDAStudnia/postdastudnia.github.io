@@ -1,0 +1,39 @@
+<style>
+  .onas-container {
+    display: flex;
+    flex-direction: row; /* Na komputerze obok siebie: zdjęcie po lewej, tekst po prawej */
+    gap: 30px;
+    align-items: center;
+    margin: 25px 0;
+  }
+
+  /* Ramka dopasowana co do piksela do logo z header.html */
+  .onas-foto-frame {
+    flex: 1 1 45%;
+    border: 3px solid var(--primary-color);
+    border-radius: 10px;
+    padding: 4px;
+    line-height: 0;
+    background-color: var(--bg-color);
+    box-sizing: border-box;
+  }
+
+  .onas-foto-frame img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+    object-fit: cover;
+  }
+
+  .onas-tekst {
+    flex: 1 1 55%;
+    line-height: 1.6;
+    color: var(--text-color);
+  }
+
+  /* Na smartfonie: zdjęcie na górze, tekst pod spodem */
+  @media (max-width: 700px) {
+    .onas-container {
+      flex-direction: column;
+      gap: 

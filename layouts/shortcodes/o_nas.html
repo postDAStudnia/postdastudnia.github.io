@@ -1,13 +1,12 @@
 <style>
   .onas-container {
     display: flex;
-    flex-direction: row; /* Na komputerze obok siebie: zdjęcie po lewej, tekst po prawej */
+    flex-direction: row;
     gap: 30px;
     align-items: center;
     margin: 25px 0;
   }
 
-  /* Ramka dopasowana co do piksela do logo z header.html */
   .onas-foto-frame {
     flex: 1 1 45%;
     border: 3px solid var(--primary-color);
@@ -32,7 +31,6 @@
     color: var(--text-color);
   }
 
-  /* Na smartfonie: zdjęcie na górze, tekst pod spodem */
   @media (max-width: 700px) {
     .onas-container {
       flex-direction: column;

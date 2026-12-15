@@ -4,9 +4,8 @@ quote: "Gdzie są dwaj albo trzej zebrani w&nbsp;imię moje, tam jestem pośród
 quote_ref: "Mt 18, 20"
 ---
 
-Spotykamy się w&nbsp;[<em>sali "Niebo"</em>] przy ul.&nbsp;Piekary 24 w&nbsp;Toruniu.
+Spotykamy się w&nbsp;{{< obrazek_modal tekst="sali „Niebo”" plik="lokalizacja.png" >}} przy <a href="https://google.com" target="_blank" rel="noopener noreferrer">ul.&nbsp;Piekary 24</a> w&nbsp;Toruniu.
 
 ### Najbliższe terminy
 
 {{< harmonogram >}}
-

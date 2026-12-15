@@ -7,8 +7,10 @@
     margin: 25px 0;
   }
 
+  /* Mniejsza ramka dopasowana do proporcji tekstu (ok. 32% szerokości) */
   .onas-foto-frame {
-    flex: 1 1 45%;
+    flex: 0 0 32%;
+    max-width: 300px;
     border: 3px solid var(--primary-color);
     border-radius: 10px;
     padding: 4px;
@@ -26,17 +28,23 @@
   }
 
   .onas-tekst {
-    flex: 1 1 55%;
+    flex: 1;
     line-height: 1.6;
     color: var(--text-color);
   }
 
-  @media (max-width: 300px) {
+  /* Na smartfonie: zdjęcie na górze (wyśrodkowane), tekst pod spodem */
+  @media (max-width: 700px) {
     .onas-container {
       flex-direction: column;
       gap: 20px;
     }
-    .onas-foto-frame, .onas-tekst {
+    .onas-foto-frame {
+      width: 100%;
+      max-width: 320px;
+      flex: none;
+    }
+    .onas-tekst {
       width: 100%;
       flex: none;
     }

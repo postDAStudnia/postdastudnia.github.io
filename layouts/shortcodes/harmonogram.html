@@ -1,11 +1,44 @@
+<style>
+  .schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 20px 0;
+  }
+  .schedule-item {
+    border-left: 4px solid var(--primary-color);
+    background-color: var(--light-bg, #f4f7f9);
+    padding: 15px 20px;
+    border-radius: 0 8px 8px 0;
+  }
+  .schedule-date {
+    font-size: 0.9em;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 4px;
+    text-transform: uppercase;
+  }
+  .schedule-title {
+    font-size: 1.15em;
+    font-weight: bold;
+    color: var(--text-color);
+    margin-bottom: 6px;
+  }
+  .schedule-desc {
+    font-size: 0.95em;
+    color: var(--bio-color, #1a1a1a);
+    line-height: 1.5;
+  }
+</style>
+
 <div class="schedule-list">
     {{ range hugo.Data.harmonogram }}
     <div class="schedule-item">
         <div class="schedule-date">
-            {{ .data }} {{ with .godzina }}• godz. {{ . }}{{ end }}
+            {{ .display_date }} {{ with .time }}• godz. {{ . }}{{ end }}
         </div>
-        <div class="schedule-title">{{ .temat }}</div>
-        {{ with .opis }}
+        <div class="schedule-title">{{ .title }}</div>
+        {{ with .description }}
         <div class="schedule-desc">{{ . }}</div>
         {{ end }}
     </div>

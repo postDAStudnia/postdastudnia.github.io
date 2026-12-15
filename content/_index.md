@@ -5,7 +5,6 @@ quote_ref: "Ps 42, 8"
 ---
 
 {{< o_nas >}}
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Jesteśmy grupą absolwentów w wieku 26–35 lat, którzy chcą "wstać z kanapy", rozwijać bliską relację z Bogiem i dzielić się tym, co nas na co dzień napędza.
+Spotykamy się w wybrane soboty o 17:00 w sali „Niebo”. Rozważamy Pismo Święte, medytujemy, a potem ozmawiamy o wierze, pasjach, życiu i nie tylko. Jeśli szukasz pogłębionej formacji i ciekawych dyskusji – przyjdź!
 {{< /o_nas >}}

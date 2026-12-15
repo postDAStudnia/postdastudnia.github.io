@@ -9,5 +9,5 @@ Jesteśmy grupą absolwentów w wieku 26–35 lat, którzy chcą <a href="https:
 
 Spotykamy się w [wybrane soboty](https://postdastudnia.github.io/spotkania/) o 17:00 w sali „Niebo”. Rozważamy Pismo Święte, medytujemy, a potem rozmawiamy o wierze, pasjach, życiu i nie tylko. 
 
-Jeśli szukasz pogłębionej formacji i ciekawych dyskusji – przyjdź!
+Jeśli szukasz pogłębionej formacji i inspirujących dyskusji – przyjdź!
 {{< /o_nas >}}

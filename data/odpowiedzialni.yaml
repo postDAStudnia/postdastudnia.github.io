@@ -1,10 +1,12 @@
 - role: "Duszpasterz"
-  name: "ks. Imię Nazwisko"
-  url: "https://twoja-strona-ksiedza.pl"
+  name: "o. Mateusz Orłowski SJ"
+  photo: "/images/duszpasterz.jpg"
+  url: "https://mateuszorlowski.com/"
   description: |
-    Opieka duchowa, Msze&nbsp;Święte, spotkania formacyjne i&nbsp;rozmowy indywidualne.
+    Opieka duchowa, Msze&nbsp;Święte, konferencje i&nbsp;rozmowy indywidualne.
 
 - role: "Szefowa Duszpasterstwa"
-  name: "Imię Nazwisko"
+  name: "Ola Wysocka"
+  photo: "/images/szefowa.jpg"
   description: |
     Koordynacja działań wspólnoty i&nbsp;organizacja wydarzeń.

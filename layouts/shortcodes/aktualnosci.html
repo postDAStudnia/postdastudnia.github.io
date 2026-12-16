@@ -1,0 +1,91 @@
+<style>
+  .news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 18px 0;
+  }
+  .news-item {
+    background-color: var(--light-bg, #f4f7f9);
+    padding: 14px 18px;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+  }
+  .news-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .news-date {
+    font-size: 0.8em;
+    font-weight: bold;
+    color: var(--primary-color);
+    text-transform: uppercase;
+  }
+  .news-tag {
+    font-size: 0.72em;
+    font-weight: bold;
+    background-color: rgba(0, 0, 0, 0.06);
+    color: var(--text-color);
+    padding: 2px 8px;
+    border-radius: 12px;
+    text-transform: uppercase;
+  }
+  .news-title {
+    font-size: 1.05em;
+    font-weight: bold;
+    color: var(--text-color);
+    margin-bottom: 5px;
+  }
+  .news-desc {
+    font-size: 0.9em;
+    color: var(--bio-color, #1a1a1a);
+    line-height: 1.5;
+  }
+  .news-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 0.85em;
+    font-weight: bold;
+    color: var(--primary-color);
+    text-decoration: none;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+</style>
+
+{{ $today := now.Format "2006-01-02" }}
+{{ $active_news := slice }}
+
+{{ range hugo.Data.aktualnosci }}
+  {{ if or (not .date) (ge .date $today) }}
+    {{ $active_news = $active_news | append . }}
+  {{ end }}
+{{ end }}
+
+<div class="news-list">
+  {{ range $active_news }}
+    <div class="news-item">
+      <div class="news-header">
+        <div class="news-date">{{ .display_date }}</div>
+        {{ with .tag }}
+          <span class="news-tag">{{ . }}</span>
+        {{ end }}
+      </div>
+      <div class="news-title">{{ .title }}</div>
+      {{ with .description }}
+        <div class="news-desc">{{ . }}</div>
+      {{ end }}
+      {{ if and .link_text .link_url }}
+        <a class="news-link" href="{{ .link_url }}" target="_blank" rel="noopener noreferrer">
+          {{ .link_text }} →
+        </a>
+      {{ end }}
+    </div>
+  {{ else }}
+    <p>Brak nowych ogłoszeń na najbliższe dni. Zajrzyj do zakładki Spotkania, aby sprawdzić stały harmonogram.</p>
+  {{ end }}
+</div>

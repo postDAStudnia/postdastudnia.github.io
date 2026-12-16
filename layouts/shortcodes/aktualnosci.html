@@ -84,7 +84,7 @@
       </div>
       <div class="news-title">{{ .title }}</div>
       {{ with .description }}
-        <div class="news-desc">{{ . }}</div>
+        <div class="news-desc">{{ . | safeHTML }}</div>
       {{ end }}
       {{ if and .link_text .link_url }}
         <a class="news-link" href="{{ .link_url }}" target="_blank" rel="noopener noreferrer">

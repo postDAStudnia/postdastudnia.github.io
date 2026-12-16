@@ -9,7 +9,6 @@
     background-color: var(--light-bg, #f4f7f9);
     padding: 14px 18px;
     border-radius: 8px;
-    border-left: 4px solid var(--primary-color);
   }
   .news-header {
     display: flex;
@@ -17,12 +16,17 @@
     justify-content: space-between;
     gap: 8px;
     margin-bottom: 4px;
+    flex-wrap: wrap;
   }
   .news-date {
     font-size: 0.8em;
     font-weight: bold;
     color: var(--primary-color);
     text-transform: uppercase;
+  }
+  .news-time {
+    color: var(--text-color);
+    opacity: 0.8;
   }
   .news-tag {
     font-size: 0.72em;
@@ -70,7 +74,9 @@
   {{ range $active_news }}
     <div class="news-item">
       <div class="news-header">
-        <div class="news-date">{{ .display_date }}</div>
+        <div class="news-date">
+          {{ .display_date }}{{ with .time }} <span class="news-time">&bull; godz. {{ . }}</span>{{ end }}
+        </div>
         {{ with .tag }}
           <span class="news-tag">{{ . }}</span>
         {{ end }}
@@ -81,7 +87,7 @@
       {{ end }}
       {{ if and .link_text .link_url }}
         <a class="news-link" href="{{ .link_url }}" target="_blank" rel="noopener noreferrer">
-          {{ .link_text }} →
+          {{ .link_text }} &rarr;
         </a>
       {{ end }}
     </div>

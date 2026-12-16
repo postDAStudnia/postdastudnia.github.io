@@ -1,0 +1,3 @@
+{{ with .photo }}
+  <img class="person-photo" src="{{ . | relURL }}" alt="{{ $.name }}">
+{{ end }}

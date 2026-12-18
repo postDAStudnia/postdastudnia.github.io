@@ -1,5 +1,5 @@
 <div class="people-list">
-  {{ range site.Data.odpowiedzialni }}
+  {{ range hugo.Data.odpowiedzialni }}
     <div class="person-card">
       {{ $name := .name }}
       {{ with .photo }}

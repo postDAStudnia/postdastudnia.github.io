@@ -1,3 +1,22 @@
-{{ with .photo }}
-  <img class="person-photo" src="{{ . | relURL }}" alt="{{ $.name }}">
-{{ end }}
+<div class="people-list">
+  {{ range site.Data.odpowiedzialni }}
+    <div class="person-card">
+      {{ $name := .name }}
+      {{ with .photo }}
+        <img class="person-photo" src="{{ . | relURL }}" alt="{{ $name }}">
+      {{ end }}
+      
+      <div class="person-info">
+        <h3 class="person-name">
+          {{ if .url }}
+            <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>
+          {{ else }}
+            {{ .name }}
+          {{ end }}
+        </h3>
+        <p class="person-role"><strong>{{ .role }}</strong></p>
+        <div class="person-description">{{ .description | markdownify }}</div>
+      </div>
+    </div>
+  {{ end }}
+</div>

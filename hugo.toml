@@ -1,5 +1,5 @@
 baseURL = 'https://postdastudnia.github.io'
-languageCode = 'pl'
+locale = 'pl'
 defaultContentLanguage = 'pl'
 title = 'Grupa Postakademicka'
 

@@ -5,18 +5,6 @@
 #  title: "Spotkanie biblijne"
 #  description: "Proszę przynieść Pismo Święte i&nbsp;przekąski."
 
-- date: "2026-12-28"
-  display_date: "28 grudnia 2026"
-  time: "15:00"
-  tag: "Integracja"
-  title: "Wyjście na łyżwy & film"
-  description: |
-    Zbiórka pod lodowiskiem Tor-Tor (ul.&nbsp;gen.&nbsp;Józefa&nbsp;Bema&nbsp;23).
-    
-    Po łyżwach idziemy do salki Duszpasterstwa i&nbsp;oglądamy film „Perfect Days”.
-
-    Delkaracja jedzenia dostępna w&nbsp;formularzu na czacie Duszpasterstwa.
-
 - date: "2026-12-31"
   display_date: "31 grudnia 2026"
   time: "do ustalenia"
@@ -25,3 +13,22 @@
   description: |
     Salka Bacówki (ul.&nbsp;św.&nbsp;Józefa&nbsp23/35). Zgłoszenia do Oli Wysockiej.
 
+- date: "2027-02-01"
+  display_date: "2 stycznia 2027"
+  time: "do ustalenia"
+  tag: "Integracja"
+  title: "Łyżwy"
+  description: |
+    Wyjście na lodowisko. Dokładne miejsce podane wkrótce. Zgłoszenia do Oli Wysockiej
+
+- date: "2027-01-09"
+  display_date: "9 stycznia 2027"
+  time: "17:00"
+  tag: "Formacja"
+  title: "Medytacja"
+  description: |
+    Wprowadzenie do modlitwy&nbsp;w ciszy&nbsp;w duchu ignacjańskim.
+
+    Po spotkaniu wspólne śpiewanie kolęd.
+
+    Proszę przynieść zdrowe jedzenie na wspólny stół.

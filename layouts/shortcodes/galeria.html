@@ -1,0 +1,9 @@
+<div class="galeria-grid">
+  {{ range (readDir "static/images/galeria") }}
+    {{ if not .IsDir }}
+      <div class="galeria-item">
+        <img src="/images/galeria/{{ .Name }}" alt="Zdjęcie ze spotkania duszpasterstwa Studnia" loading="lazy">
+      </div>
+    {{ end }}
+  {{ end }}
+</div>

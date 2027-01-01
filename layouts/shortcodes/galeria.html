@@ -1,8 +1,9 @@
 <style>
   .galeria-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 28px;
+    /* Komputer: 2 kolumny -> [z1, z2], [z3, z4], [z5, z6]... */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
     margin: 25px 0;
   }
 
@@ -11,7 +12,6 @@
     flex-direction: column;
   }
 
-  /* Ramka identyczna jak w odpowiedzialni.html i o_nas.html */
   .galeria-foto-frame {
     border: 3px solid var(--primary-color);
     border-radius: 10px;
@@ -23,7 +23,8 @@
 
   .galeria-foto-frame img {
     width: 100%;
-    height: 220px;
+    /* Równe proporcje dla każdego zdjęcia w siatce (np. 4:3 lub 16:9) */
+    aspect-ratio: 4 / 3;
     border-radius: 6px;
     display: block;
     object-fit: cover;
@@ -31,11 +32,19 @@
 
   .galeria-caption {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    font-size: 0.95em;
+    font-size: 1em;
     color: var(--text-color);
-    margin-top: 10px;
+    margin-top: 12px;
     text-align: center;
     line-height: 1.4;
+  }
+
+  /* Smartfon: 1 kolumna -> [z1], [z2], [z3]... */
+  @media (max-width: 700px) {
+    .galeria-grid {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
   }
 </style>
 
